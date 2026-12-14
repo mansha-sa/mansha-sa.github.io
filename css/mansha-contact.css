@@ -1,0 +1,7 @@
+.mansha-contact { box-sizing:border-box; width:min(100% - 40px,1100px); margin:40px auto 16px; padding:24px 0; border-block-start:1px solid #d8d2c5; color:inherit; font:inherit; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:start; gap:16px 36px; }
+.mansha-contact h2 {font-size:1.1rem; margin:0 0 8px; color:inherit;}
+.mansha-contact p {font-size:.88rem; margin:0; line-height:1.8;}
+.mansha-contact nav {display:flex; flex-wrap:wrap; gap:10px 22px; align-items:center;}
+.mansha-contact a {color:inherit; font-size:.88rem; text-decoration:underline; text-underline-offset:4px;}
+.mansha-contact a:focus-visible {outline:2px solid currentColor; outline-offset:4px;}
+@media(max-width:600px){.mansha-contact{flex-direction:column;}}
