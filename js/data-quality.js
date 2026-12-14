@@ -1,0 +1,6 @@
+import {extractOrigin} from './ocr-origin.js';
+export function rawIngredients(p){return p?.ingredients_text_ar||p?.ingredients_text_en||p?.ingredients_text||'';}
+export function ingredientSpan(raw){const s=String(raw||'');const start=/(?:المكونات|ingredients)\s*[:：]/i.exec(s);let t=start?s.slice(start.index+start[0].length):s;const end=/(?:معلومات\s+الحساسية|مسببات\s+الحساسية|المستورد|الموزع|صنع\s+في|صنعت\s+في|allergy\s+(?:information|advice)|allergens?\s*:|may contain\b|imported by|distributed by|made in\b|manufactured in\b)/i.exec(t);if(end)t=t.slice(0,end.index);return t.trim().replace(/[,،;؛.\s]+$/,'');}
+export function originHint(p){if(p?.manufacturing_places?.trim())return null;const r=extractOrigin(rawIngredients(p));return r.status==='candidate'?r.candidate:null;}
+export function ingredientHints(p){const s=ingredientSpan(rawIngredients(p));const patterns={milk:/\b(?:milk|lactose|whey)\b|الحليب|اللاكتوز|مصل الحليب/i,soybeans:/\b(?:soy|soya|soybean)\b|الصويا/i,gluten:/\b(?:wheat|barley|rye)\b|دقيق القمح|الشعير/i,nuts:/\b(?:hazelnuts?|almonds?|walnuts?)\b|البندق|اللوز|الجوز/i,peanuts:/\bpeanuts?\b|الفول السوداني/i,eggs:/\beggs?\b|البيض/i,sesame:/\bsesame\b|السمسم/i};return Object.entries(patterns).filter(([k,re])=>re.test(s)).map(([k])=>k);}
+export function formatNutrition(n){return n===null?'':n>0&&n<0.01?String(n):String(Number(n.toFixed(2)));}
