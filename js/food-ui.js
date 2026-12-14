@@ -1,4 +1,4 @@
-import {rawIngredients,ingredientSpan,ingredientHints,formatNutrition} from './data-quality.js';
+import {rawIngredients,ingredientSpan,ingredientHints,formatNutrition} from './data-quality.js?v=quality-4';
 import {categories,assessFood,nutrition,foodKey,readFoodPrefs} from './food.js';
 const el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e;};
 const prefs=()=>{try{return readFoodPrefs(localStorage)}catch{return []}};

@@ -1,5 +1,5 @@
-import { editorialProduct } from "./editorial-product.js";
-import {renderFood} from "./food-ui.js";
+import { editorialProduct } from "./editorial-product.js?v=quality-4";
+import {renderFood} from "./food-ui.js?v=quality-4";
 import { loadPreferences } from "./preferences-store.js";
 import { renderLibrary } from "./library-ui.js";
 import { lookupProduct, originAssessment } from "./product-engine.js";
