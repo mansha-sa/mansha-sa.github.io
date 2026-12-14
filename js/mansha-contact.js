@@ -3,7 +3,9 @@ function updateContact(){
  const footer=document.querySelector('footer'); if(!footer)return;
  let section=document.getElementById('mansha-contact');
  if(!section){section=document.createElement('section');section.id='mansha-contact';section.className='mansha-contact';section.setAttribute('aria-labelledby','mansha-contact-title');section.innerHTML='<div><h2 id="mansha-contact-title"></h2><p></p></div><nav><a href="mailto:ajwan1alturki@gmail.com"></a><a href="https://github.com/ajwanturki" target="_blank" rel="noopener noreferrer"></a><a href="https://ajwanturki.github.io/" target="_blank" rel="noopener noreferrer"></a></nav>';}
- if(section.parentElement!==footer)footer.append(section);
+ const brand=footer.querySelector(':scope > div');
+if(!brand)return;
+if(section.parentElement!==brand)brand.append(section);
 footer.classList.add('mansha-unified-footer');
 section.classList.add('mansha-footer-contact');
  const lang=document.documentElement.lang.toLowerCase().startsWith('en')||document.documentElement.dir==='ltr'?'en':'ar';
