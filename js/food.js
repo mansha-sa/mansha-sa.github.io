@@ -1,0 +1,5 @@
+export const categories={gluten:'الحبوب المحتوية على الجلوتين',milk:'الحليب',eggs:'البيض',peanuts:'الفول السوداني',nuts:'المكسرات',soybeans:'الصويا',sesame:'السمسم',fish:'الأسماك',crustaceans:'القشريات',molluscs:'الرخويات',mustard:'الخردل',celery:'الكرفس',lupin:'الترمس','sulphur-dioxide-and-sulphites':'الكبريتيت'};
+export function assessFood(p){const tags=x=>Array.isArray(x)?x.filter(t=>typeof t==='string'):[];const a=tags(p?.allergens_tags),b=tags(p?.traces_tags);const has=(list,k)=>list.includes('en:'+k);return Object.keys(categories).map(k=>({key:k,state:has(a,k)&&has(b,k)?'both':has(a,k)?'contains':has(b,k)?'traces':'unknown'}));}
+export function nutrition(p){return ['energy-kcal','sugars','salt','fat','proteins','sodium'].map(k=>({key:k,value:typeof p?.nutriments?.[k+'_100g']==='number'&&Number.isFinite(p.nutriments[k+'_100g'])&&p.nutriments[k+'_100g']>=0?p.nutriments[k+'_100g']:null}));}
+export const foodKey='mansha.food.preferences.v1';
+export function readFoodPrefs(storage){try{const a=JSON.parse(storage.getItem(foodKey)||'[]');return Array.isArray(a)?a.filter(k=>Object.hasOwn(categories,k)):[];}catch{return [];}}

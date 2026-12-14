@@ -1,0 +1,20 @@
+#preferences.guide-section{max-width:1120px;width:100%;box-sizing:border-box;padding:clamp(16px,3vw,32px)}
+#preferences>h2{margin:0 0 24px!important}
+#preferences .prefs-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+#preferences .prefs-origin,#preferences .prefs-allergy{min-width:0;margin:0!important;padding:20px!important;border:1px solid #ded9ce;border-radius:14px;background:transparent}
+#preferences .prefs-layout h3{color:#243f83;font-size:1.15rem;margin:0 0 12px!important}
+#preferences .personal-prefs{max-width:none!important;margin:0!important;padding:0!important;display:block}
+#preferences .pref-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0!important;margin:0!important;min-height:0!important}
+#preferences .pref-segments{display:flex;flex-shrink:0;width:auto!important;gap:2px;padding:3px!important}
+#preferences .pref-segments button{min-width:0!important;min-height:36px!important;padding:5px 10px!important;font-size:.85rem!important;margin:0!important}
+#preferences .prefs-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+#preferences .prefs-actions button,#preferences .prefs-allergy>button{margin:0!important;min-height:42px;padding:8px 12px;font-size:.88rem}
+#preferences .prefs-origin .hint,#preferences .prefs-allergy p{font-size:.8rem;line-height:1.65;margin:10px 0!important}
+#preferences [role=status]:empty{display:none}
+#preferences .food-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:12px 0 16px}
+#preferences .food-choice{min-width:0;min-height:42px;padding:7px 9px;font-size:.85rem;line-height:1.45;box-sizing:border-box}
+#preferences .food-choice input{flex:none;margin:0}
+#preferences .food-choice:has(input:checked){border-color:#243f83;background:#243f83;color:white}
+#preferences .food-choice:focus-within{outline:2px solid #243f83;outline-offset:2px}
+@media(max-width:900px){#preferences .prefs-layout{grid-template-columns:1fr}#preferences .prefs-allergy{grid-row:1}#preferences .prefs-origin{grid-row:2}}
+@media(max-width:380px){#preferences .pref-row{flex-wrap:wrap}#preferences .food-grid{grid-template-columns:1fr}}

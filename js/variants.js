@@ -1,0 +1,2 @@
+export function compareText(a,b){const norm=v=>String(v||'').normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');a=norm(a);b=norm(b);return !a||!b?'unknown':a===b?'same':'different';}
+export function compareProducts(a,b){return {name:compareText(a?.product_name_ar||a?.product_name,b?.product_name_ar||b?.product_name),brand:compareText(a?.brands,b?.brands),quantity:compareText(a?.quantity,b?.quantity),ingredients:compareText(a?.ingredients_text,b?.ingredients_text)};}

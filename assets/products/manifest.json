@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Nutella",
+    "code": "80177173",
+    "image": "./assets/products/80177173.png",
+    "source": "https://images.openfoodfacts.org/images/products/000/008/017/7173/front_en.511.400.jpg",
+    "source_page": "https://world.openfoodfacts.org/product/80177173"
+  },
+  {
+    "name": "Kinder bueno",
+    "code": "80052760",
+    "image": "./assets/products/80052760.png",
+    "source": "https://images.openfoodfacts.org/images/products/000/008/005/2760/front_en.719.400.jpg",
+    "source_page": "https://world.openfoodfacts.org/product/80052760"
+  },
+  {
+    "name": "SNICKERS",
+    "code": "5900951311505",
+    "image": "./assets/products/5900951311505.png",
+    "source": "https://images.openfoodfacts.org/images/products/590/095/131/1505/front_en.266.400.jpg",
+    "source_page": "https://world.openfoodfacts.org/product/5900951311505"
+  },
+  {
+    "name": "Panzani Lasagne wheat pasta",
+    "code": "3038351480100",
+    "image": "./assets/products/3038351480100.png",
+    "source": "https://images.openfoodfacts.org/images/products/303/835/148/0100/front_en.22.400.jpg",
+    "source_page": "https://world.openfoodfacts.org/product/3038351480100"
+  },
+  {
+    "name": "Crunchy Oats & Dark Chocolate",
+    "code": "8410076600479",
+    "image": "./assets/products/8410076600479.png",
+    "source": "https://images.openfoodfacts.org/images/products/841/007/660/0479/front_en.82.400.jpg",
+    "source_page": "https://world.openfoodfacts.org/product/8410076600479"
+  },
+  {
+    "name": "زبادي المراعي",
+    "code": "6281007040655",
+    "image": "./assets/products/6281007040655.png",
+    "source": "https://images.openfoodfacts.org/images/products/628/100/704/0655/front_en.57.400.jpg",
+    "source_page": "https://world.openfoodfacts.org/product/6281007040655"
+  },
+  {
+    "name": "BASILICO",
+    "code": "8076809513739",
+    "image": "./assets/products/8076809513739.png",
+    "source": "https://images.openfoodfacts.org/images/products/807/680/951/3739/front_en.88.400.jpg",
+    "source_page": "https://world.openfoodfacts.org/product/8076809513739"
+  },
+  {
+    "name": "Oreo Cookies",
+    "code": "7622201765286",
+    "image": "./assets/products/7622201765286.png",
+    "source": "https://images.openfoodfacts.org/images/products/762/220/176/5286/front_en.83.400.jpg",
+    "source_page": "https://world.openfoodfacts.org/product/7622201765286"
+  }
+]
