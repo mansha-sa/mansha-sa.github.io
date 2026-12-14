@@ -1,0 +1,6 @@
+{
+  "preferred": ["SA", "GB", "DE"],
+  "avoid": ["EG", "AE"],
+  "unknownPolicy": "verify",
+  "usePrefixAsOrigin": false
+}
